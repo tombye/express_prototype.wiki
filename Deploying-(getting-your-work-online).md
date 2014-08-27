@@ -50,3 +50,29 @@ Push to the dev remote:
 Now your dev branch will be live at [dev-name].herokuapp.com
 
 Note that you have to add 'dev:master' this time - if you dont add this, Heroku assumes you want the master branch to be deployed.
+
+## Adding authentication
+
+If you don't want the wider world to be looking at your prototype then you can add some basic username/password authentication.
+
+The first step is set some environment variables for your Heroku instance. You can do this in the Heroku admin console or by running the following commands:
+
+`heroku config:set NODE_ENV=production`
+`heroku config:set USERNAME=username_here`
+`heroku config:set PASSWORD=password_here`
+
+Then, at the start of app.js, authenticate against the provided username and password only when running in the production environment:
+
+`var username = process.env.USERNAME;`
+`var password = process.env.PASSWORD;`
+`var env = process.env.NODE_ENV || 'development';`
+
+`if (env === 'production'){`
+	`if (!username || !password){`
+		`console.log('Username or password is not set, exiting.');`
+		`process.exit(1);`
+	`}`
+	`app.use(express.basicAuth(username, password));`
+`}`
+
+Your app will prompt you for a password when accessed on Heroku (but not when running locally).

@@ -53,15 +53,15 @@ Note that you have to add 'dev:master' this time - if you dont add this, Heroku 
 
 ## Adding authentication
 
-If you don't want the wider world to be looking at your prototype then you can add some basic username/password authentication.
+If you don't want the wider world to be looking at your prototype then you can add some basic username/password authentication. Only one set of credentials is supported at this time.
 
-The first step is set some environment variables for your Heroku instance. You can do this in the Heroku admin console or by running the following commands:
+The first step is set some environment variables on your Heroku instance. You can do this in the Heroku admin console (under Settings ▶ Config Variables) or by running the following shell commands:
 
 `heroku config:set NODE_ENV=production`
 `heroku config:set USERNAME=username_here`
 `heroku config:set PASSWORD=password_here`
 
-Then, at the start of app.js, authenticate against the provided username and password only when running in the production environment:
+Then, at the start of app.js, authenticate against the provided username and password when running in the production environment (i.e. Heroku):
 
 `var username = process.env.USERNAME;`
 `var password = process.env.PASSWORD;`
@@ -75,4 +75,4 @@ Then, at the start of app.js, authenticate against the provided username and pas
 	`app.use(express.basicAuth(username, password));`
 `}`
 
-Your app will prompt you for a password when accessed on Heroku (but not when running locally).
+Your app will now prompt you for a password when accessed on Heroku (but not when running locally).

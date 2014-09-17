@@ -24,7 +24,7 @@ Your best bet is to use the Ruby version of Sass to compile your SCSS. Functiona
 
 ## Writing code
 
-You write your Sass in [public/sass](../tree/master/public/sass) and the prototyping app will compile it into the CSS used in your page (found in [public/css](../tree/master/stylesheets)). The app watches your files so this will happen automatically.
+You write your Sass in [app/assets/sass](../tree/master/app/assets/sass) and the prototyping app will compile it into the CSS used in your page (found in /public/css). The app watches your files so this will happen automatically.
 
 There is already a CSS file included to use called [application.scss](../blob/master/public/sass/application.scss) which compiles into [application.css](../blob/master/public/stylesheets/application.css). Note that Sass files are identified by the `.scss` extension.
 

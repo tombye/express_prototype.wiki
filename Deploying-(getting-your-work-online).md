@@ -20,7 +20,7 @@ Your prototype would then be available online at [http://my-prototype.herokuapp.
 
 If you make a change to your prototype, commit your changes as usual then run:
 
-`git push heroku`
+`git push heroku master`
 
 to push your changes to Heroku
 

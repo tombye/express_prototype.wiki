@@ -96,7 +96,7 @@ This is known as a **path** and should match the one at the bottom of your Finde
 1. the path in Finder starts with **Macintosh HD**
 2. instead of having arrows as separators, the path in Terminal has forward-slashes (/)
 
-The `pwd` command means **Present Working Directory**. If you ever get a bit lost using Terminal, type `pwd` and it will show you where you are.
+The `pwd` command means **Print Working Directory**. If you ever get a bit lost using Terminal, type `pwd` and it will show you where you are.
 
 ## Seeing what’s in that directory
 

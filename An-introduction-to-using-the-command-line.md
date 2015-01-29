@@ -158,7 +158,7 @@ drwxr-xr-x   2 annesmith  admin    68 01 Jan 11:56 Downloads
 -rw-r--r--   1 annesmith  admin    11 03 Jan 22:48 notes.txt
 ```
 
-By default, Macs won’t show files that start with a period. They're normally used by other programs so don’t need to be seen by normal users. Nonetheless, they are there in your GUI, Finder just doesn’t show you them.
+By default, Macs won’t show files that start with a period. They're normally used by other programs so don’t need to be seen by normal users. Nonetheless, they are there in your GUI, Finder just doesn’t show them.
 
 If you want to see them in Finder, [you can make them appear](http://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks/), in which case you’d see something like this:
 

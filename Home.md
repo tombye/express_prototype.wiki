@@ -1,6 +1,0 @@
-1. [Getting started](https://github.com/tombye/express_prototype/wiki/Getting-started)
-2. [Making pages](https://github.com/tombye/express_prototype/wiki/Making-pages)
-3. [Writing CSS](https://github.com/tombye/express_prototype/wiki/Writing-CSS)
-4. [Deploying (getting your work online)](https://github.com/tombye/express_prototype/wiki/Deploying-(getting-your-work-online))
-5. [Creating routes](https://github.com/tombye/express_prototype/wiki/Creating-routes)
-6. [Tips and tricks](https://github.com/tombye/express_prototype/wiki/Tips-and-Tricks)
